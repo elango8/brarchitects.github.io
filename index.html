@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BR Architects</title>
+  <link rel="icon" type="image/x-icon" href="images/OIP__4_-removebg-preview.png" style="font-size: xx-large;">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 3px;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Trebuchet MS', sans-serif;
+      line-height: 1.6;
+      background-color: rgb(231, 247, 254);
+      color: #333;
+      background-image: url('images/OIP\ \(3\).webp');
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-radius: 10px 10px 10px 10px;
+      box-shadow: 0 2px 5px rgba(7, 33, 71, 0.1);
+    }
+
+    #nav-right a {
+      display: inline-block;
+      padding: 2px;
+      margin: 4px;
+      flex-direction: row;
+      margin-left: 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      transition: color 0.3s;
+      border-bottom: 1px solid gainsboro;
+      text-align: center;
+    }
+
+    #nav-right a:hover {
+      color: #007BFF;
+      border:1px solid #fffefe ;
+      padding: 2px;
+      border-radius: 5px;
+      background-color: aliceblue;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .header-img {
+      position: relative;
+      text-align: center;
+      color: white;
+    }
+
+    #head-access-logo1 {
+      position: absolute;
+      top: 50%;
+      left:50%;
+      transform: translate(-50%,-50%);
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    #head-black-logo2 {
+      background-color: black;
+      padding: 8px;
+      color: white;
+      font-size: 30px;
+    }
+
+    .main-image-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .pro-image1 {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    .pro-image1 img {
+      width: 100%;
+      display: block;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    /* .pro-image1:hover img {
+      transform: scale(1.05);
+    } */
+
+    .pro-image1 div {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background-color: black;
+      color: white;
+      padding: 5px;
+      font-size: 14px;
+      border-radius: 3px;
+    }
+
+    .main-about {
+      padding: 40px 20px;
+      background-color: #fff;
+    }
+
+    .main-about h3 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .main-about p {
+      max-width: 800px;
+      margin: 0 auto 30px auto;
+      text-align: center;
+    }
+
+    .about-authors {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .about-img {
+      background:rgb(240, 239, 239);
+      padding: 15px;
+      text-align: center;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .about-img:hover {
+      transform: translate(5px,5px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-img img {
+      border-radius: 50%;
+      margin-bottom: 10px;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+
+    #contact-btn {
+      background-color: #000;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .contact-main {
+      padding: 40px 40px;
+      background-color: #fcfafa;
+    }
+
+    .info input {
+      margin-bottom: 10px;
+      padding: 10px;
+      font-size: 16px;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .contact-main button {
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .contact-main button:hover {
+      background-color: black;
+    }
+
+    .footer-data {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media screen and (max-width: 850px) {
+      #head-access-logo1 {
+        font-size: 18px;
+      }
+
+      .navigation {
+        flex-direction:row;
+        align-items: flex-start;
+      }
+
+      #nav-right a {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+      #nav-left{
+        font-size: 15px;
+      }
+      #srcimg{
+         height:400px;
+      }
+    }
+
+    @media screen and ( max-width:500px) {
+      .navigation{
+        flex-direction:column;
+        display: flex;
+
+      }
+      #srcimg{
+        height: 250px;
+      }
+      #nav-right a {
+        margin-left: 0;
+        margin-top: 10px;
+        font-size: 13px;
+      }
+      #nav-left{
+        font-size: 15px;
+      }
+      #about-img img{
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head> 
+<body>
+  <!-- Navigation -->
+  <div class="navigation">
+    <div id="nav-left">
+      <h2 style="color: gainsboro;"><strong style="color: black;">BR</strong> Architects</h2>
+    </div>
+    <div id="nav-right">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Header Image -->
+  <div class="header-img">
+    <img id="srcimg" src="images/architect.jpg" alt="branding" height="600px" width="100%">
+    <h1 id="head-access-logo1"><span id="head-black-logo2">BR</span> Architects</h1>
+  </div>
+
+  <!-- Projects Section -->
+  <section id="projects" style="background-color: white;">
+    <h3 style="padding:20px; text-align:start;color: rgb(0, 5, 5);font-size: x-large;">Projects</h3>
+    <hr>
+    <div class="main-image-container">
+      <div class="pro-image1"><div>Summer House</div><img src="images/house2.jpg"></div>
+      <div class="pro-image1"><div>Brick House</div><img src="images/house3.jpg"></div>
+      <div class="pro-image1"><div>Renovated</div><img src="images/house4.jpg"></div>
+      <div class="pro-image1"><div>Barn House</div><img src="images/house5.jpg"></div>
+      <div class="pro-image1"><div>Summer House</div><img src="images/house2.jpg"></div>
+      <div class="pro-image1"><div>Brick House</div><img src="images/house3.jpg"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="main-about">
+    <h3 style="text-align: center;font-size: x-large;">About</h3>
+    <hr>
+    <p style="text-align: center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod elit at magna finibus, at varius nisi blandit. Cras non tellus nec justo lacinia bibendum.</p>
+    <div class="about-authors">
+      <div class="about-img">
+        <img src="images/1.webp" alt="John Doe">
+        <h3>John Doe</h3>
+        <h4 style="color: darkgrey;">CEO & Founder</h4>
+        <p style="color: rgb(29, 50, 68);">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+        <button id="contact-btn">Contact</button>
+      </div>
+      <div class="about-img">
+        <img src="images/3.webp" alt="Jane Doe">
+        <h3 >Jane Doe</h3>
+        <h4 style="color: darkgrey;">Architect</h4>
+        <p style="color: rgb(29, 50, 68);">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+        <button id="contact-btn">Contact</button>
+      </div>
+      <div class="about-img">
+        <img src="images/4.webp" alt="Mike Ross">
+        <h3 >Mike Ross</h3>
+        <h4 style="color: darkgrey;">Architect</h4>
+        <p style="color: rgb(29, 50, 68);">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+        <button id="contact-btn">Contact</button>
+      </div>
+      <div class="about-img">
+        <img src="images/2.webp" alt="Dan Star">
+        <h3>Dan Star</h3>
+        <h4 style="color: darkgrey;">Architect</h4>
+        <p style="color: rgb(29, 50, 68)">Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+        <button id="contact-btn">Contact</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- message or comment Section -->
+  <section id="contact" class="contact-main">
+    <h3 style="font-size: x-large;">Message</h3>
+    <hr><br>
+    <p>Lets get in touch and talk about your next project.</p>
+    <br>
+    <div class="info">
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <input type="text" placeholder="Subject">
+      <input type="text" placeholder="Comment">
+    </div>
+    <button>SEND MESSAGE</button>
+  </section>
+
+  <!-- Map Section -->
+  <div class="road-map">
+    <img src="images/map.jpg" alt="road map" width="100%" height="400px">
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-data">
+    <p>Powered by <span style="text-decoration: underline;">w3.css</span></p>
+  </footer>
+</body>
+</html>
