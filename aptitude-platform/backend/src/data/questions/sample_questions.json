@@ -1,0 +1,12 @@
+[
+  {"topic_slug":"percentages","question":"If the price of an item increases by 20% and then decreases by 20%, what is the net change?","option_a":"0%","option_b":"4% decrease","option_c":"4% increase","option_d":"2% decrease","answer":"B","difficulty":"easy","source":"seed"},
+  {"topic_slug":"percentages","question":"What percent of 80 is 20?","option_a":"15%","option_b":"20%","option_c":"25%","option_d":"30%","answer":"C","difficulty":"easy","source":"seed"},
+  {"topic_slug":"profit-and-loss","question":"A shopkeeper buys an article for $500 and sells it at a loss of 10%. Selling price?","option_a":"$450","option_b":"$500","option_c":"$550","option_d":"$600","answer":"A","difficulty":"easy","source":"seed"},
+  {"topic_slug":"time-and-work","question":"A can do a work in 10 days, B in 15 days. Together they do it in?","option_a":"6 days","option_b":"8 days","option_c":"9 days","option_d":"12 days","answer":"A","difficulty":"easy","source":"seed"},
+  {"topic_slug":"time-speed-distance","question":"A train 120m long passes a pole in 6 seconds. Speed?","option_a":"20 m/s","option_b":"22 m/s","option_c":"18 m/s","option_d":"24 m/s","answer":"A","difficulty":"easy","source":"seed"},
+  {"topic_slug":"averages","question":"Average of 10, 20, 30, 40 is","option_a":"20","option_b":"25","option_c":"30","option_d":"35","answer":"B","difficulty":"easy","source":"seed"},
+  {"topic_slug":"probability","question":"Probability of getting a head in a fair coin toss is","option_a":"1/4","option_b":"1/2","option_c":"3/4","option_d":"1","answer":"B","difficulty":"easy","source":"seed"},
+  {"topic_slug":"simple-interest","question":"SI on $1000 at 10% per annum for 2 years is","option_a":"$100","option_b":"$150","option_c":"$200","option_d":"$250","answer":"C","difficulty":"easy","source":"seed"},
+  {"topic_slug":"compound-interest","question":"CI on $1000 at 10% compounded annually for 2 years is","option_a":"$200","option_b":"$210","option_c":"$220","option_d":"$205","answer":"B","difficulty":"easy","source":"seed"},
+  {"topic_slug":"ratio-and-proportion","question":"If a:b = 2:3 and b:c = 4:5 then a:c =","option_a":"8:15","option_b":"2:5","option_c":"3:5","option_d":"5:8","answer":"A","difficulty":"easy","source":"seed"}
+]
