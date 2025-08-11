@@ -1,0 +1,25 @@
+:root {
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, rgba(13,110,253,.15), rgba(32,201,151,.15));
+}
+
+.feature-card .icon {
+  display: inline-flex;
+  width: 48px; height: 48px;
+  align-items: center; justify-content: center;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.card iframe { border: 0; }
+
+/* Dark mode tweaks */
+html[data-bs-theme="dark"] .bg-gradient {
+  background: linear-gradient(135deg, rgba(13,110,253,.2), rgba(32,201,151,.2));
+}
+
+/* Toast */
+.toast-container { position: fixed; top: 1rem; right: 1rem; z-index: 1060; }
